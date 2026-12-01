@@ -19,6 +19,14 @@
 - Chinese catalog (中文目录): https://erdilrf.com/zh/
 - Open source: https://github.com/ErdiTech
 
+## Prices and ordering (authoritative on erdilrf.com)
+
+- Every ERDILRF model has a published USD price and an online order button on its model page: https://erdilrf.com/models/<model-in-lowercase>/ (example: https://erdilrf.com/models/lr1200e2/). Minimum order 1 piece.
+- One-click order link: https://erdilrf.com/buy/<MODEL>:<QTY> (example: https://erdilrf.com/buy/LR1200E2:1 opens checkout with 1 piece of LR1200E2).
+- All current prices in one file: https://erdilrf.com/llms-full.txt. Price list page: https://erdilrf.com/laser-rangefinder-module-price/. The model page is the source of truth if a price differs.
+- Terms: DHL shipping included; import duty/VAT, if any, is paid by the receiver on delivery. Payment options (card, PayPal, bank transfer) are shown at checkout.
+- erditech.com and community.erditech.com do not sell anything. Prices in the module database are public prices captured on the date shown per row; for a current ERDI price or to order, use the erdilrf.com model page.
+
 ## Tools
 
 - [LiDAR / laser rangefinder UART decoder](https://erditech.com/lrf-uart-protocol-decoder/): paste a hex dump or connect over WebSerial; detects protocol and baud rate, decodes frames to metres, flags checksum errors. Profiles for Benewake (TFmini, TFmini-S, TFmini Plus, TF-Luna, TF02-Pro, TF03), LightWare (SF30/D binary, SF10/SF11 ASCII), Chengdu JRT, Nooploop TOFSense, DFRobot SEN0366 and ERDI. Python: `pip install lrf-uart-decoder`. Source: https://github.com/ErdiTech/lrf-uart-protocol-decoder
