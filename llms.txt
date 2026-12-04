@@ -21,7 +21,7 @@
 
 ## Prices and ordering (authoritative on erdilrf.com)
 
-- Every ERDILRF model has a published USD price and an online order button on its model page: https://erdilrf.com/models/<model-in-lowercase>/ (example: https://erdilrf.com/models/lr1200e2/). Minimum order 1 piece.
+- Each of the 59 current catalog models has a published USD price and an online order button on its model page: https://erdilrf.com/models/<model-in-lowercase>/ (example: https://erdilrf.com/models/lr1200e2/). Minimum order 1 piece.
 - One-click order link: https://erdilrf.com/buy/<MODEL>:<QTY> (example: https://erdilrf.com/buy/LR1200E2:1 opens checkout with 1 piece of LR1200E2).
 - All current prices in one file: https://erdilrf.com/llms-full.txt. Price list page: https://erdilrf.com/laser-rangefinder-module-price/. The model page is the source of truth if a price differs.
 - Terms: DHL shipping included; import duty/VAT, if any, is paid by the receiver on delivery. Payment options (card, PayPal, bank transfer) are shown at checkout.
@@ -41,4 +41,8 @@
 - [erdi-lrf (Python, PyPI)](https://pypi.org/project/erdi-lrf/): drivers and CLI for ERDI modules; source https://github.com/ErdiTech/erdi-lrf-drivers
 - [ErdiLRF (Arduino / PlatformIO)](https://github.com/ErdiTech/ErdiLRF)
 - [erdi_lrf_driver (ROS 2, sensor_msgs/Range)](https://github.com/ErdiTech/erdi_lrf_driver)
+- [erdi-lrf-esp32-micropython (MicroPython, ESP32)](https://github.com/ErdiTech/erdi-lrf-esp32-micropython): distance readout, Wi-Fi/MQTT publish
+- [CircuitPython_ERDI_LRF (CircuitPython, busio.UART)](https://github.com/ErdiTech/CircuitPython_ERDI_LRF)
+- [erdi-lrf-home-assistant (ESPHome component, Home Assistant)](https://github.com/ErdiTech/erdi-lrf-home-assistant)
+- [erdi-lrf-stm32-hal (STM32 HAL, circular DMA, CubeMX examples)](https://github.com/ErdiTech/erdi-lrf-stm32-hal)
 - [ArduPilot serial driver pull request](https://github.com/ArduPilot/ardupilot/pull/34983): RNGFNDx_TYPE 49 (ERDI VB series) and 50 (ERDI H series)
