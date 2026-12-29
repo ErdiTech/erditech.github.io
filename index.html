@@ -6,6 +6,9 @@
 <title>ERDI TECH / ERDI LASER: Laser Rangefinder Modules and Open Tools</title>
 <meta name="description" content="ERDI TECH LTD (Chengdu) manufactures 905 nm and 1535 nm laser rangefinder modules (ERDILRF) and maintains a free UART decoder, spec database, and drivers.">
 <link rel="canonical" href="https://erditech.com/">
+<link rel="alternate" hreflang="en" href="https://erditech.com/">
+<link rel="alternate" hreflang="zh-CN" href="https://erditech.com/zh/">
+<link rel="alternate" hreflang="x-default" href="https://erditech.com/">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
@@ -32,10 +35,25 @@
       "@type": "Organization",
       "@id": "https://erdilrf.com/#organization",
       "name": "ERDI TECH LTD",
-      "legalName": "ERDI TECH LTD",
-      "alternateName": ["ERDI TECH", "ErdiTech", "ERDILRF", "ERDI LASER", "铒迪科技（成都）有限公司"],
+      "legalName": "铒迪科技（成都）有限公司",
+      "alternateName": [
+        "铒迪科技",
+        "ERDI TECH",
+        "ErdiTech"
+      ],
       "url": "https://erdilrf.com/",
-      "logo": "https://erditech.com/assets/img/erdi-logo.webp",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://erditech.com/assets/img/erdi-logo.webp"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "USCC",
+          "name": "Unified Social Credit Code",
+          "value": "91510100MA64PTJK1U"
+        }
+      ],
       "foundingDate": "2021-05-07",
       "email": "tommy@erdimail.com",
       "address": {
@@ -48,34 +66,67 @@
       },
       "contactPoint": {
         "@type": "ContactPoint",
-        "contactType": "sales",
+        "contactType": "sales and engineering support",
         "name": "Tommy Yu",
         "email": "tommy@erdimail.com",
         "url": "https://erdilrf.com/contact/",
         "areaServed": "Worldwide",
-        "availableLanguage": ["en", "zh"]
+        "availableLanguage": [
+          "en",
+          "zh"
+        ]
       },
-      "brand": { "@type": "Brand", "name": "ERDILRF" },
+      "brand": [
+        {
+          "@type": "Brand",
+          "@id": "https://erdilrf.com/#brand",
+          "name": "ERDI LASER",
+          "alternateName": [
+            "ERDILRF"
+          ]
+        },
+        {
+          "@type": "Brand",
+          "@id": "https://erdisensors.com/#brand",
+          "name": "ERDI Sensors"
+        }
+      ],
+      "knowsAbout": [
+        "905 nm pulsed dToF laser rangefinder modules",
+        "1535 nm erbium-glass eye-safe laser rangefinder modules",
+        "Uncooled 8um and 12um VOx LWIR thermal camera cores",
+        "UART and I2C hardware integration for ArduPilot, PX4, and ROS 2"
+      ],
       "sameAs": [
-        "https://erditech.com/",
         "https://github.com/ErdiTech",
         "https://huggingface.co/erdilrf",
         "https://pypi.org/project/erdi-lrf/",
-        "https://www.wikidata.org/wiki/Q141948021",
         "https://www.linkedin.com/company/erdilrf/",
         "https://x.com/erdilrf",
         "https://www.youtube.com/@erdilrf_official",
-        "https://www.pinterest.com/erditechltd/"
+        "https://www.pinterest.com/erditechltd/",
+        "https://dev.to/erdilrf_tommy",
+        "https://www.tindie.com/stores/erdilrf/",
+        "https://www.hackster.io/erdilrf-tommy"
       ]
     },
     {
       "@type": "WebSite",
       "@id": "https://erditech.com/#website",
       "name": "ERDI TECH",
-      "alternateName": ["ErdiTech", "erditech.com"],
+      "alternateName": [
+        "铒迪科技",
+        "ErdiTech",
+        "erditech.com"
+      ],
       "url": "https://erditech.com/",
-      "inLanguage": ["en", "zh-CN"],
-      "publisher": { "@id": "https://erdilrf.com/#organization" }
+      "inLanguage": [
+        "en",
+        "zh-CN"
+      ],
+      "publisher": {
+        "@id": "https://erdilrf.com/#organization"
+      }
     },
     {
       "@type": "SoftwareApplication",
@@ -85,30 +136,82 @@
       "url": "https://erditech.com/lrf-uart-protocol-decoder/",
       "codeRepository": "https://github.com/ErdiTech/lrf-uart-protocol-decoder",
       "license": "https://opensource.org/licenses/MIT",
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-      "publisher": { "@id": "https://erdilrf.com/#organization" }
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://erdilrf.com/#organization"
+      }
     },
     {
       "@type": "Dataset",
       "name": "Laser rangefinder and LiDAR module database",
-      "description": "Open comparison dataset of laser rangefinder and single-point LiDAR modules with a source URL and capture date for every row.",
+      "description": "Open comparison dataset of 190 laser rangefinder, LiDAR and laser-source models across 20 manufacturers with source URLs and capture dates.",
       "url": "https://erditech.com/laser-rangefinder-module-database/",
-      "sameAs": ["https://github.com/ErdiTech/laser-rangefinder-module-database", "https://doi.org/10.5281/zenodo.24125641"],
+      "sameAs": [
+        "https://github.com/ErdiTech/laser-rangefinder-module-database",
+        "https://huggingface.co/datasets/erdilrf/laser-rangefinder-module-database",
+        "https://doi.org/10.5281/zenodo.24125641"
+      ],
       "license": "https://opensource.org/licenses/MIT",
-      "creator": { "@id": "https://erdilrf.com/#organization" }
+      "creator": {
+        "@id": "https://erdilrf.com/#organization"
+      }
     },
     {
       "@type": "FAQPage",
       "@id": "https://erditech.com/#faq",
       "mainEntity": [
-        { "@type": "Question", "name": "What is ERDI TECH?", "acceptedAnswer": { "@type": "Answer", "text": "ERDI TECH LTD (ErdiTech, 铒迪科技（成都）有限公司) is a company in Chengdu, China, founded on 7 May 2021. It makes 905 nm and 1535 nm laser rangefinder modules and single point LiDAR sensors." } },
-        { "@type": "Question", "name": "Are ERDI TECH, ERDI LASER and ERDILRF the same company?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. ERDI TECH LTD is the maker. ERDI LASER and ERDILRF are the names its modules are sold under, and erdilrf.com is the catalog and order site." } },
-        { "@type": "Question", "name": "How do erditech.com and erdilrf.com differ?", "acceptedAnswer": { "@type": "Answer", "text": "erditech.com is the brand home and hosts the free tools, data and drivers. Specs, datasheets, prices and orders for all 59 models are on erdilrf.com." } },
-        { "@type": "Question", "name": "Which wavelengths do ERDI modules use?", "acceptedAnswer": { "@type": "Answer", "text": "The catalog covers 905 nm and 1535 nm modules. Every model has published specs on erdilrf.com/models/." } },
-        { "@type": "Question", "name": "Are the decoder, database and drivers free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The UART decoder and the module database are MIT licensed, and the drivers for Python, Arduino, ROS 2, MicroPython, CircuitPython, ESPHome and STM32 are open source on github.com/ErdiTech." } },
-        { "@type": "Question", "name": "Can I use an ERDI module with ArduPilot or PX4?", "acceptedAnswer": { "@type": "Answer", "text": "There is a wiring guide for UART rangefinders on Pixhawk, ArduPilot and PX4, and an ArduPilot serial driver has been submitted upstream as pull request 34983." } },
-        { "@type": "Question", "name": "Where can engineers ask technical questions?", "acceptedAnswer": { "@type": "Answer", "text": "On community.erditech.com, a Q&A forum answered by ERDI engineers in English, Chinese, Japanese, German and Spanish." } },
-        { "@type": "Question", "name": "How do I get a quote?", "acceptedAnswer": { "@type": "Answer", "text": "Send your application, target and range through erdilrf.com/contact/, by email to tommy@erdimail.com or on WhatsApp at +86 133 0819 5790. You get a model recommendation, datasheet and quote." } }
+        {
+          "@type": "Question",
+          "name": "What is ERDI TECH (铒迪科技)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ERDI TECH LTD (legal Chinese name: 铒迪科技（成都）有限公司, Unified Social Credit Code 91510100MA64PTJK1U) is an ISO 9001:2015 certified optoelectronic company founded on 7 May 2021 in Chengdu Hi-Tech Zone, China. It develops and supplies 905 nm and 1535 nm laser rangefinder modules (ERDILRF / ERDI LASER) and uncooled LWIR thermal camera cores (ERDI Sensors)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do erdilrf.com, specs.erdilrf.com, erdisensors.com and erditech.com divide the ERDI catalog?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "erdilrf.com lists 59 priced and online-orderable laser models (47 rangefinder modules and 12 erbium-glass sources, MOQ 1 pc with DHL included). specs.erdilrf.com documents 62 laser models with verbatim range test conditions and open JSON/CSV files. erdisensors.com lists 16 uncooled 8um and 12um VOx LWIR thermal camera cores, radiometric modules and civil UAV gimbals. erditech.com is the ERDI TECH brand home hosting MIT-licensed tools, drivers and the Hardware Integration Handbook."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are ERDI TECH, ERDI LASER, ERDILRF and ERDI Sensors the same company?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. ERDI TECH LTD (铒迪科技（成都）有限公司) is the legal entity. ERDI LASER and ERDILRF are its laser rangefinder brands on erdilrf.com, and ERDI Sensors is its uncooled LWIR thermal core division on erdisensors.com."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where are UART logic voltage levels, SW-SHOT enable rules and connector specs documented?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Model-specific UART logic levels (such as fixed 3.3 V on LR1000E2 and LRF600H, or 3.3 V/5 V on LR1200E2), enable pin polarities, startup inrush currents and explicit unverified boundaries are published in the Mature Product Hardware Integration Handbook at https://erditech.com/engineering-faq/ and answered on https://community.erditech.com/."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use an ERDI module with ArduPilot, PX4 or ROS 2?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Set SERIALx_PROTOCOL=9 in ArduPilot with our Lua script (RNGFND1_TYPE=36) or upstream pull request #34983 (TYPE 49 for VB series, TYPE 50 for H series), or use our MIT-licensed ROS 2, Python (pip install erdi-lrf), Arduino, STM32 HAL and ESP32 MicroPython drivers on github.com/ErdiTech."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I order 1 piece or request a formal quote?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Order single units directly on erdilrf.com/models/ (USD price includes worldwide DHL Express; receiver pays import duty/VAT if applicable), or email your target, range and interface to tommy@erdimail.com / WhatsApp +86 133 0819 5790."
+          }
+        }
       ]
     }
   ]
@@ -130,11 +233,11 @@
 </svg>
 <header class="hd" id="top">
   <a class="hd-brand" href="/" aria-label="ERDI TECH home"><img src="/assets/img/erdi-logo.webp" alt="ERDI LASER" width="674" height="96"><span>ERDI TECH LTD</span></a>
-  <nav class="hd-nav" aria-label="Main"><ul><li><a href="/#modules">Modules</a></li><li><a href="/#tools">Open tools</a></li><li><a href="/laser-rangefinder-module-database/">Database</a></li><li><a href="https://community.erditech.com/">Community</a></li><li><a href="/#company">Company</a></li><li><a href="/#zh" lang="zh-CN">中文</a></li></ul></nav>
+  <nav class="hd-nav" aria-label="Main"><ul><li><a href="/#modules">Modules</a></li><li><a href="/#tools">Open tools</a></li><li><a href="/laser-rangefinder-module-database/">Database</a></li><li><a href="/engineering-faq/">Hardware Q&amp;A</a></li><li><a href="https://erdisensors.com/">Thermal Cores</a></li><li><a href="https://community.erditech.com/">Community</a></li><li><a href="/zh/" lang="zh-CN">中文 · 铒迪科技</a></li></ul></nav>
   <a class="btn btn-blue hd-cta" href="https://erdilrf.com/contact/">Get a quote</a>
   <a class="hd-q" href="https://erdilrf.com/contact/">Quote</a>
   <details class="hd-menu"><summary aria-label="Menu"><span></span>Menu</summary>
-    <ul><li><a href="/#modules">Modules</a></li><li><a href="/#tools">Open tools</a></li><li><a href="/laser-rangefinder-module-database/">Database</a></li><li><a href="https://community.erditech.com/">Community</a></li><li><a href="/#company">Company</a></li><li><a href="/#faq">Questions</a></li><li><a href="/#zh">中文</a></li><li><a class="btn btn-blue" href="https://erdilrf.com/contact/">Get a quote</a></li></ul>
+    <ul><li><a href="/#modules">Modules</a></li><li><a href="/#tools">Open tools</a></li><li><a href="/laser-rangefinder-module-database/">Database</a></li><li><a href="https://community.erditech.com/">Community</a></li><li><a href="/#company">Company</a></li><li><a href="/engineering-faq/">Hardware Q&amp;A</a></li><li><a href="https://erdisensors.com/">Thermal Cores</a></li><li><a href="/zh/" lang="zh-CN">中文 · 铒迪科技</a></li><li><a class="btn btn-blue" href="https://erdilrf.com/contact/">Get a quote</a></li></ul>
   </details>
 </header>
 
@@ -270,7 +373,7 @@
 <section class="blk intro" aria-labelledby="intro-title">
   <div class="blk-l"><p class="kick">ERDI TECH LTD · CHENGDU, SINCE 2021</p><h2 id="intro-title">Built in Chengdu. Sold worldwide.</h2></div>
   <div class="blk-r">
-    <p class="big"><strong>59 models</strong> for drones, robots and measurement, sold worldwide as ERDILRF and ERDI LASER. Every model has a published datasheet and price.</p>
+    <p class="big"><strong>59 priced laser models</strong> on erdilrf.com (62 documented with range conditions on specs.erdilrf.com) plus <strong>16 LWIR thermal cores</strong> on erdisensors.com, built in Chengdu by ERDI TECH LTD (铒迪科技).</p>
     <p>A pulse leaves the module, hits the target and returns. The catalog covers both common wavelengths, from the ≤5 g SPD1200N2 to the 3 km LRF3000A1 and 18 km LRF1830C. Order one piece by PayPal or bank transfer, ask an ERDI engineer in the community, or get a quote for production.</p>
     <ul class="facts-row"><li><b class="mono">2021</b><span>founded in Chengdu, China</span></li><li><b class="mono">1 pc</b><span>MOQ, PayPal or bank</span></li><li><b class="mono">905 / 1535</b><span>nm wavelengths in the catalog</span></li></ul>
   </div>
@@ -327,7 +430,7 @@
 
 <section class="blk res" aria-labelledby="res-title">
   <div class="blk-l"><p class="kick">ENGINEERING RESOURCES</p><h2 id="res-title">Pick, wire and buy a module</h2><p class="muted">Datasheets, docs and prices live on erdilrf.com.</p></div>
-  <div class="blk-r"><ul class="res-list"><li><a href="https://erdilrf.com/selector/"><b>Module selector</b><span>Filter by wavelength, range, accuracy, weight, size and price, compare four, export CSV.</span></a></li><li><a href="https://erdisensors.com/"><b>LWIR thermal cores &amp; radiometric modules</b><span>Uncooled 8 µm shutterless (9 g) and 12 µm 640×512 / 1280×1024 VOx thermal cores, DRI range calculator and FLIR Boson alternatives on erdisensors.com.</span></a></li><li><a href="https://erdisensors.com/tools/eoir-integration/"><b>EO/IR thermal + LRF co-boresight guide</b><span>Pair LWIR thermal camera cores with 905 nm and 1535 nm laser rangefinders for UAV inspection gimbals and robotics.</span></a></li><li><a href="https://erdilrf.com/downloads/"><b>Datasheets and CAD</b><span>Datasheets, user manuals, UART protocol notes and 3D references for 59 models.</span></a></li><li><a href="https://erdilrf.com/docs/"><b>Integration docs</b><span>Developer documentation: a first reading in five minutes and compatibility at a glance.</span></a></li><li><a href="https://community.erditech.com/"><b>Engineering community (Q&amp;A)</b><span>Search answered questions by model or keyword, or ask a new one. ERDI engineers reply.</span></a></li><li><a href="https://erdilrf.com/knowledge/"><b>Engineering guides</b><span>Notes on 905 nm DToF ranging, 1535 nm, UART protocols and flight controllers.</span></a></li><li><a href="https://erdilrf.com/how-to-buy/"><b>How to buy</b><span>MOQ one piece, PayPal or bank transfer, sample and production quotes.</span></a></li><li><a href="https://erdilrf.com/laser-rangefinder-module-price/"><b>Price list</b><span>Price list: public, from 1 pc.</span></a></li><li><a href="https://erdilrf.com/models/"><b>All 59 models on erdilrf.com</b><span>Datasheets, docs and prices for every model.</span></a></li></ul></div>
+  <div class="blk-r"><ul class="res-list"><li><a href="https://erdilrf.com/selector/"><b>Module selector</b><span>Filter by wavelength, range, accuracy, weight, size and price, compare four, export CSV.</span></a></li><li><a href="https://erdisensors.com/"><b>LWIR thermal cores &amp; radiometric modules</b><span>Uncooled 8 µm shutterless (9 g) and 12 µm 640×512 / 1280×1024 VOx thermal cores, DRI range calculator and FLIR Boson alternatives on erdisensors.com.</span></a></li><li><a href="https://erdisensors.com/tools/eoir-integration/"><b>EO/IR thermal + LRF co-boresight guide</b><span>Pair LWIR thermal camera cores with 905 nm and 1535 nm laser rangefinders for UAV inspection gimbals and robotics.</span></a></li><li><a href="https://erdilrf.com/downloads/"><b>Datasheets and CAD</b><span>Datasheets, user manuals, UART protocol notes and 3D references for 59 models.</span></a></li><li><a href="https://erdilrf.com/docs/"><b>Integration docs</b><span>Developer documentation: a first reading in five minutes and compatibility at a glance.</span></a></li><li><a href="/engineering-faq/"><b>Hardware integration handbook (Q&amp;A)</b><span>Provenance-tagged answers on UART voltage levels, SW-SHOT polarity, inrush current, I2C retention, ArduPilot/PX4 and Y16 radiometry.</span></a></li><li><a href="https://community.erditech.com/"><b>Engineering community (Q&amp;A)</b><span>Search answered questions by model or keyword, or ask a new one. ERDI engineers reply.</span></a></li><li><a href="https://erdilrf.com/knowledge/"><b>Engineering guides</b><span>Notes on 905 nm DToF ranging, 1535 nm, UART protocols and flight controllers.</span></a></li><li><a href="https://erdilrf.com/how-to-buy/"><b>How to buy</b><span>MOQ one piece, PayPal or bank transfer, sample and production quotes.</span></a></li><li><a href="https://erdilrf.com/laser-rangefinder-module-price/"><b>Price list</b><span>Price list: public, from 1 pc.</span></a></li><li><a href="https://erdilrf.com/models/"><b>All 59 models on erdilrf.com</b><span>Datasheets, docs and prices for every model.</span></a></li></ul></div>
 </section>
 
 <section id="tools" class="split-band tools" aria-labelledby="tools-title">
@@ -388,11 +491,12 @@
   <div class="blk-r"><dl class="facts"><dt>Legal name</dt><dd>ERDI TECH LTD (铒迪科技（成都）有限公司)</dd>
           <dt>Founded</dt><dd>7 May 2021, Chengdu, China</dd>
           <dt>Address</dt><dd>Room 2812, 28/F, Building 3, No. 88 Jiaozi Avenue, Chengdu Hi-Tech Zone, Sichuan 610041, China</dd>
-          <dt>Products</dt><dd>905 nm and 1535 nm laser rangefinder modules (brand: ERDILRF) and uncooled 8 µm / 12 µm LWIR VOx thermal imaging cores</dd>
-          <dt>Catalog and orders</dt><dd><a href="https://erdilrf.com/">erdilrf.com</a> (laser rangefinders) · <a href="https://erdisensors.com/">erdisensors.com</a> (LWIR thermal cores)</dd>
+          <dt>Unified credit code</dt><dd class="mono">91510100MA64PTJK1U · ISO 9001:2015 (02825Q11586R0S, R&amp;D and sale of optoelectronic devices)</dd>
+          <dt>Products</dt><dd>905 nm and 1535 nm laser rangefinder modules (brand: ERDILRF / ERDI LASER) and uncooled 8 µm / 12 µm LWIR VOx thermal imaging cores (brand: ERDI Sensors)</dd>
+          <dt>Catalog scope</dt><dd><a href="https://erdilrf.com/">erdilrf.com</a> (59 priced laser models) · <a href="https://specs.erdilrf.com/">specs.erdilrf.com</a> (62 documented laser specs) · <a href="https://erdisensors.com/">erdisensors.com</a> (16 LWIR thermal cores &amp; civil gimbals)</dd>
           <dt>Open source</dt><dd><a href="https://github.com/ErdiTech">github.com/ErdiTech</a></dd></dl>
-    <div id="zh" class="zh" lang="zh-CN"><h2>铒迪科技 ERDI TECH</h2>
-        <p>铒迪科技（成都）有限公司（ERDI TECH LTD）生产 905 nm 和 1535 nm 激光测距模块，以 ERDILRF 品牌面向全球销售，用于无人机定高、机器人避障、测绘和工业测距。中文产品目录和公开价格见 <a href="https://erdilrf.com/zh/">erdilrf.com/zh/</a>；选型和报价请联系 Tommy Yu（海外销售）：<a href="mailto:tommy@erdimail.com">tommy@erdimail.com</a> / WhatsApp <span class="nowrap">+86 133 0819 5790</span></p></div>
+    <div id="zh" class="zh" lang="zh-CN"><h2>铒迪科技（成都）有限公司 · ERDI TECH LTD</h2>
+        <p>铒迪科技（成都）有限公司（英文名 ERDI TECH LTD，统一社会信用代码 91510100MA64PTJK1U，2021 年 5 月 7 日成立于成都高新区）专注于 905 nm / 1535 nm 激光测距模块、铒玻璃激光器与非制冷氧化钒红外热成像机芯研发销售。完整中文品牌中心、三站目录分工（erdilrf.com 59 款公开单价、specs.erdilrf.com 62 款测试条件库、erdisensors.com 16 款红外机芯）与成熟产品硬件集成答疑请进 <a href="/zh/">erditech.com/zh/ 中文品牌与开源工程中心 →</a> 或查阅 <a href="/zh/engineering-faq/">《成熟产品硬件集成技术问答手册》</a>。</p></div>
   </div>
 </section>
 </main>
@@ -407,7 +511,7 @@
       <ul class="ft-cols">
         <li><span class="ft-h">Open tools</span><a href="/lrf-uart-protocol-decoder/">UART decoder</a><a href="/laser-rangefinder-module-database/">Module database</a><a href="/laser-rangefinder-module-database/guides/">Selection guides</a><a href="https://github.com/ErdiTech">GitHub</a></li>
         <li><span class="ft-h">Company</span><a href="https://erdilrf.com/erdi-laser/">ERDI LASER</a><a href="https://erdilrf.com/erdi-tech/">About ERDI TECH</a><a href="https://erdilrf.com/zh/erdi-laser/" lang="zh-CN">铒迪激光</a><a href="https://erdilrf.com/zh/erdi-tech/" lang="zh-CN">铒迪科技</a></li>
-        <li><span class="ft-h">Help</span><a href="https://community.erditech.com/">Engineering community</a><a href="https://erdilrf.com/how-to-buy/">How to buy</a><a href="https://erdilrf.com/contact/">Get a quote</a></li>
+        <li><span class="ft-h">Help &amp; Specs</span><a href="/engineering-faq/">Hardware Q&amp;A handbook</a><a href="https://specs.erdilrf.com/">62-model spec matrix</a><a href="https://erdisensors.com/">16 LWIR thermal cores</a><a href="https://community.erditech.com/">Engineering community</a><a href="/zh/" lang="zh-CN">铒迪科技中文中心</a></li>
       </ul>
     </div>
   </div>

@@ -1,0 +1,133 @@
+# ERDI TECH / 铒迪科技（成都）有限公司 (erditech.com)
+
+> ERDI TECH LTD (legal Chinese name: 铒迪科技（成都）有限公司; Unified Social Credit Code 91510100MA64PTJK1U; ISO 9001:2015 cert. 02825Q11586R0S for R&D and sale of optoelectronic devices), founded 7 May 2021 in Chengdu, China, develops and supplies 905 nm and 1535 nm laser rangefinder modules (ERDILRF / ERDI LASER) and uncooled 8um/12um VOx LWIR thermal camera cores (ERDI Sensors). erditech.com is the brand home hosting MIT-licensed engineering tools, open datasets, 7 driver libraries, and the provenance-verified Mature Product Hardware Integration Handbook.
+
+## Official Catalog Scope Across ERDI Domains
+
+- [ERDILRF Online Store — 59 Priced Laser Models](https://erdilrf.com/): 47 laser rangefinder modules and 12 erbium-glass laser sources with live USD unit prices, 1-piece MOQ, online checkout, and worldwide DHL Express shipping included.
+- [ERDILRF Chinese Store — 铒迪科技中文激光商城](https://erdilrf.com/zh/): Chinese catalog supporting corporate RMB 13% VAT special invoices and international settlement.
+- [ERDI LRF Specification Matrix — 62 Documented Laser Models](https://specs.erdilrf.com/): Verbatim manufacturer range test conditions, wavelength physics guides, and downloadable JSON/CSV specifications (no commercial pricing).
+- [ERDI Sensors — 16 Uncooled LWIR Thermal Camera Cores & Civil Gimbals](https://erdisensors.com/): Non-ITAR 8um shutterless (9g) and 12um (640x512 / 1280x1024) VOx thermal cores, -20C to +550C calibrated radiometric modules, Johnson DRI simulator, and FLIR Boson / Lynred cross-reference (Chinese: https://erdisensors.com/zh/).
+- [ERDI Engineering Community — Multilingual Verified Q&A Forum](https://community.erditech.com/): Powered by Apache Answer; model-tagged hardware Q&A answered by ERDI engineers in English, 中文, 日本語, Deutsch, and Español.
+
+## Brand Hubs & Hardware Integration Handbooks (erditech.com)
+
+- [ERDI TECH Brand & Open Engineering Tools Home (EN)](https://erditech.com/): Interactive ToF optical bench, featured 905 nm / 1535 nm modules, and open-source tool index.
+- [铒迪科技（成都）有限公司中文品牌与开源工程中心 (ZH)](https://erditech.com/zh/): Official Chinese entity profile, 4-site catalog division matrix, and domestic/global technical support entry.
+- [Mature Product Hardware Integration Handbook (EN, 16 Topics / 53 Claims)](https://erditech.com/engineering-faq/): Provenance-tagged (T1/T2/T3/U) answers covering LR1000E2, LR1200E2, LR2000E2, SPD1200N0/N2/N4/S2G, LRF22VB, LRF50H, LRF600H, ER300/500/800 UART voltage levels, SW-SHOT polarity, inrush decoupling, I2C address retention, ArduPilot/PX4 parameters, and UVC Y16 radiometry.
+- [成熟产品硬件集成与接口溯源手册 (ZH, 16专题)](https://erditech.com/zh/engineering-faq/): Full Chinese hardware integration handbook with T1/T2/T3/U evidence badges.
+- [Extended Machine-Readable Engineering Handbook (/llms-full.txt)](https://erditech.com/llms-full.txt): Complete inline text of all 16 topics and 53 verified hardware claims for LLM ingestion.
+
+## Free MIT-Licensed Tools, Datasets & Drivers
+
+- [LiDAR / Laser Rangefinder WebSerial UART Frame Decoder](https://erditech.com/lrf-uart-protocol-decoder/): Browser WebSerial and hex-dump frame parser for ERDI (55 AA / 5C), Benewake, LightWare, JRT, Nooploop, and DFRobot (`pip install lrf-uart-decoder`).
+- [Open Laser Rangefinder & LiDAR Module Database (190 Rows, 20 Makers)](https://erditech.com/laser-rangefinder-module-database/): Sortable cross-vendor specification table archived at Zenodo DOI 10.5281/zenodo.24125641 and HuggingFace `erdilrf/laser-rangefinder-module-database`.
+- [Python & CLI Driver (`erdi-lrf` on PyPI)](https://pypi.org/project/erdi-lrf/): Source at https://github.com/ErdiTech/erdi-lrf-drivers
+- [ROS 2 Humble / Jazzy Driver (`sensor_msgs/Range`)](https://github.com/ErdiTech/erdi_lrf_driver): Official ROS 2 package for Family A and Family B ERDI sensors.
+- [Arduino / PlatformIO, STM32 HAL DMA, ESP32 MicroPython, CircuitPython & ESPHome Drivers](https://github.com/ErdiTech): 7 MIT-licensed hardware driver repositories plus ArduPilot serial driver PR #34983.
+
+## Key Corporate Facts & Contact
+
+- Legal Entity: ERDI TECH LTD / 铒迪科技（成都）有限公司 (Founded 2021-05-07, USCC 91510100MA64PTJK1U)
+- Quality System: ISO 9001:2015 Certificate No. 02825Q11586R0S (R&D and sale of optoelectronic devices, valid 2025-05-19 to 2028-05-18)
+- Address: Room 2812, 28/F, Building 3, No. 88 Jiaozi Avenue, Chengdu Hi-Tech Zone, Sichuan 610041, China
+- Sales & Engineering Contact: Tommy Yu | Email: tommy@erdimail.com | WhatsApp: +86 133 0819 5790 | Form: https://erdilrf.com/contact/
+
+---
+
+## Full Provenance-Verified Hardware Integration Claims (Reviewed 2026-12-30)
+
+### Q01: Which catalog should I use? / 三个目录各收录哪些产品？
+- **[C001 | Tier T1 | CATALOG | erdilrf.com]** EN: erdilrf.com: 59 laser models have published USD prices and online ordering: 47 rangefinder modules and 12 erbium-glass sources. | ZH: erdilrf.com：59 款激光产品公开美元单价并支持在线订购，含 47 款测距模块和 12 款铒玻璃激光源。 _(Condition: Catalog scope only, not stock; Rev: 2026-12-30)_
+- **[C002 | Tier T1 | CATALOG | specs.erdilrf.com]** EN: specs.erdilrf.com: 62 documented models include test conditions for 49 rangefinders and 13 laser sources. The store and documentation overlap. | ZH: specs.erdilrf.com：62 款激光产品有规格与测试条件记录，含 49 款测距产品和 13 款激光源。与商店有重合。 _(Condition: Catalog scope only, not stock; Rev: 2026-12-30)_
+- **[C003 | Tier T1 | CATALOG | erdisensors.com]** EN: erdisensors.com: 16 thermal products are listed separately: uncooled LWIR cores, radiometric modules and civil UAV gimbals. | ZH: erdisensors.com：另列 16 款热成像产品，涵盖非制冷长波红外机芯、测温模组和民用无人机吊舱。 _(Condition: Catalog scope only, not stock; Rev: 2026-12-30)_
+
+### Q02: LR1000E2: what voltage does UART use? / LR1000E2 的串口用什么电平？
+- **[C004 | Tier T2 | LR1000E2 | uart_logic]** EN: The LR1000E2 uses 3.3 V UART logic. Higher input tolerance is not established. | ZH: LR1000E2 的 UART 逻辑电平为 3.3 V，更高输入耐压未核实。 _(Condition: TXD/RXD only; Rev: 2026-09-14)_
+- **[C005 | Tier T2 | LR1000E2 | enable]** EN: On the confirmed LR1000E2 harness, SW-SHOT is high on the 5 V supply. Check the delivered harness before wiring. | ZH: 工厂确认的 LR1000E2 线束将 SW-SHOT 接至 5 V 高电平。接线前先核对线束版本。 _(Condition: Confirmed harness only; Rev: 2026-10-14)_
+- **[C006 | Tier T2 | LR1000E2 | connector]** EN: The LR1000E2 test harness uses a six-position connector at 0.8 mm pitch. | ZH: LR1000E2 测试线使用 6 芯、间距 0.8 mm 的接头。 _(Condition: Test cable; Rev: 2026-09-14)_
+- **[C007 | Tier U | LR1000E2 | connector_code]** EN: The mating connector ordering code remains unverified. | ZH: 配对插头的订货号还没核实。 _(Condition: Mating connector; Rev: KB 2026-12-30)_
+
+### Q03: LR1200E2: what did the factory confirm? / LR1200E2 的串口和使能怎样配合？
+- **[C008 | Tier T2 | LR1200E2 | uart_logic]** EN: The factory reported that LR1200E2 works with 3.3 V and 5 V logic. Exact input thresholds were not supplied. | ZH: 工厂确认 LR1200E2 可配合 3.3 V 和 5 V 逻辑使用，未给出具体输入阈值。 _(Condition: Verbal, LR1200E2 only; Rev: 2026-11-08)_
+- **[C009 | Tier T2 | LR1200E2 | enable]** EN: For UART control on the confirmed LR1200E2, the factory specified a high enable level. | ZH: 已确认的 LR1200E2 仅用串口控制时，工厂答复使能脚接高电平。 _(Condition: UART only; Rev: 2026-11-11)_
+- **[C010 | Tier T1 | LR1200E2 | inrush]** EN: About 350 mA is the LR1200E2 startup inrush figure. | ZH: 约 350 mA 指 LR1200E2 的启动冲击电流。 _(Condition: Startup only; Rev: KB 2026-12-30)_
+
+### Q04: LR2000E2: is a 3.45 V rail in range? / LR2000E2 用 3.45 V 供电合适吗？
+- **[C011 | Tier T1 | LR2000E2 | supply]** EN: The LR2000E2 takes 3.3 to 5 V at the module. A nominal 3.45 V is within that range. | ZH: LR2000E2 模块端供电范围为 3.3 至 5 V，标称 3.45 V 在范围内。 _(Condition: Supply only; Rev: EN v1.2)_
+- **[C012 | Tier T1 | LR2000E2 | inrush]** EN: The LR2000E2 startup inrush is below 400 mA. | ZH: LR2000E2 的启动冲击电流小于 400 mA。 _(Condition: Startup only; Rev: EN v1.2)_
+- **[C013 | Tier U | LR2000E2 | pulse_current]** EN: The peak current and pulse duration during a reading are unverified. | ZH: 测量时的脉冲峰值和脉宽尚未核实。 _(Condition: Measurement transient; Rev: KB 2026-12-30)_
+- **[C014 | Tier U | LR2000E2 | idle_current]** EN: Idle current still needs measurement. | ZH: 待机电流仍需测量。 _(Condition: Idle mode; Rev: KB 2026-12-30)_
+- **[C015 | Tier T3 | LR2000E2 | capacitance]** EN: Check the voltage at the module during startup and ranging before choosing local capacitance. | ZH: 先测模块端在启动和测量时的电压变化，再选储能电容。 _(Condition: Design check only; Rev: KB 2026-12-30)_
+
+### Q05: LR2000E2: can SW-SHOT be tied high? / LR2000E2 的 SW-SHOT 能一直拉高吗？
+- **[C016 | Tier U | LR2000E2 | enable]** EN: The LR2000E2 pin table and test instructions disagree on SW-SHOT polarity. Confirm the delivered option before fixing the level. | ZH: LR2000E2 的针脚表与测试步骤对 SW-SHOT 极性的说明不同。固定电平前须核对交付配置。 _(Condition: Pin 6, polarity and continuous enable; Rev: EN v1.2)_
+- **[C017 | Tier U | LR2000E2 | uart_logic]** EN: The supply range does not specify LR2000E2 TXD or RXD voltage limits. | ZH: 供电范围不能说明 LR2000E2 的 TXD、RXD 电压限值。 _(Condition: UART only; Rev: KB 2026-12-30)_
+- **[C018 | Tier U | LR2000E2 | connector]** EN: The LR2000E2 drawing shows six pins but does not identify a mating connector series. | ZH: LR2000E2 图上有六个引脚，没有给出配对接插件系列。 _(Condition: Connector selection; Rev: KB 2026-12-30)_
+
+### Q06: SPD1200S2G: does the enable rating apply to UART? / SPD1200S2G 的使能电压能当作串口电压吗？
+- **[C019 | Tier T1 | SPD1200S2G | enable]** EN: The SPD1200S2G Chinese manual ties SW-SHOT high to VCC in the test setup. Check the supplied option. | ZH: SPD1200S2G 中文手册的测试接法将 SW-SHOT 拉高至 VCC。实际接线须核对交付选项。 _(Condition: Test setup only; Rev: CN v1.2 2025-10)_
+- **[C020 | Tier U | SPD1200S2G | uart_logic]** EN: The SPD1200S2G manual specifies UART-TTL but no verified TX or RX voltage limits. Do not infer them from SW-SHOT. | ZH: SPD1200S2G 手册标注 UART-TTL，未核实收发电压限值。不能从 SW-SHOT 推算。 _(Condition: §7.2 caution only. Disputed English PDF excluded.; Rev: CN v1.2)_
+
+### Q07: SPD1200N2: what does TTL tell me? / SPD1200N2 的 TTL 说明了什么？
+- **[C021 | Tier T2 | SPD1200N2 | uart_type]** EN: The factory confirmed TTL on the SPD1200N2. The signal level does not track the supply voltage. | ZH: 工厂确认 SPD1200N2 使用 TTL，收发电平不随供电电压变化。 _(Condition: Reply #22, interface type only; Rev: 2026-12-15)_
+- **[C022 | Tier U | SPD1200N2 | uart_logic]** EN: The SPD1200N2 TX and RX voltages remain unconfirmed. We still need the input thresholds and tolerance. | ZH: SPD1200N2 的收发电压、阈值和输入耐压仍待确认。 _(Condition: Delivered revision; Rev: KB 2026-12-30)_
+- **[C023 | Tier U | SPD1200N2 | enable]** EN: The SPD1200N2 documents disagree on SW-SHOT. Check pin orientation for this batch before wiring. Confirm polarity and timing separately. | ZH: SPD1200N2 的 SW-SHOT 说明有冲突。接线前须核实该批次的极性、时序和针脚观察方向。 _(Condition: Delivered harness and revision; Rev: KB 2026-12-30)_
+
+### Q08: LRF22VB: does Stop Ranging put it to sleep? / LRF22VB 停测后就休眠了吗？
+- **[C024 | Tier T1 | LRF22VB | stop]** EN: The LRF22VB UART stop command stops measurement. It does not document a sleep mode. | ZH: LRF22VB 的 UART 停测指令用于停止测量，手册没有说明它会进入休眠。 _(Condition: UART stop and start; Rev: V3.0 p.5)_
+- **[C025 | Tier U | LRF22VB | stop_current]** EN: Stopped current is unverified. The average and peak operating figures do not describe this state. | ZH: 停测电流尚未核实，不能套用工作时的平均值或峰值。 _(Condition: Powered after Stop Ranging; Rev: KB 2026-12-30)_
+- **[C026 | Tier U | LRF22VB | cold_start]** EN: Time from power on to the first valid reading is unverified. | ZH: 上电到首个有效读数的时间尚未核实。 _(Condition: Cold start; Rev: KB 2026-12-30)_
+- **[C027 | Tier U | LRF22VB | resume]** EN: Time from a restart command to the first valid reading needs a separate measurement. | ZH: 恢复测量到首个有效读数的时间还要单独测量。 _(Condition: Resume while powered; Rev: KB 2026-12-30)_
+- **[C028 | Tier T3 | LRF22VB | power_gate]** EN: Test external power switching separately. Check for current entering through signal lines with the supply off. | ZH: 外部断电方案要单独验证，尤其要测断电后信号线是否反向供电。 _(Condition: Host design guidance only; Rev: KB 2026-12-30)_
+
+### Q09: LRF22VB: will a new I²C address persist? / LRF22VB 修改 I²C 地址后断电会丢吗？
+- **[C029 | Tier T1 | LRF22VB | address]** EN: The default seven-bit address is 0x52. The address register is 0x0C. | ZH: 默认七位地址是 0x52，地址寄存器是 0x0C。 _(Condition: I²C register map; Rev: V3.0)_
+- **[C030 | Tier T2 | LRF22VB | address_retention]** EN: The factory confirmed that a modified LRF22VB address survives power loss. | ZH: 工厂确认 LRF22VB 修改过的地址掉电后仍保留。 _(Condition: Reply #21, not a local bench test; Rev: 2026-12-15)_
+- **[C031 | Tier U | LRF22VB | multi_board]** EN: Initial setup of several boards sharing one address remains unverified. | ZH: 多块同址板的首次配置方法仍待核实。 _(Condition: Shared bus; Rev: KB 2026-12-30)_
+
+### Q10: SPD1200N0: how can I mount it? / SPD1200N0 没有安装孔怎么固定？
+- **[C032 | Tier T1 | SPD1200N0 | mount]** EN: The SPD1200N0 drawing shows a cylindrical housing 15.7 mm in diameter and 21.3 mm long, with no mounting holes marked. | ZH: SPD1200N0 为圆柱外壳，直径 15.7 mm，长 21.3 mm。图上未标安装孔。 _(Condition: Housing drawing; Rev: KB 2026-12-30)_
+- **[C033 | Tier T3 | SPD1200N0 | mount_option]** EN: A split clamp or collet is a fixture concept to evaluate. Check optical clearance and movement on a prototype. | ZH: 可在样机上试用分体夹环或夹套，检查光路是否受挡、固定后是否移位。 _(Condition: Concept only, not validated; Rev: KB 2026-12-30)_
+- **[C034 | Tier U | SPD1200N0 | mount_load]** EN: No approved clamp load or torque has been verified. | ZH: 尚无经确认的夹紧力或扭矩。 _(Condition: Mounting approval pending; Rev: KB 2026-12-30)_
+
+### Q11: SPD1200N4: can I machine the plate now? / SPD1200N4 能直接按说明开安装孔吗？
+- **[C035 | Tier T1 | SPD1200N4 | mount]** EN: The SPD1200N4 drawing calls out four M1.6 positions on the front plate. | ZH: SPD1200N4 图纸在前板四角标了四处 M1.6。 _(Condition: Front plate; Rev: KB 2026-12-30)_
+- **[C036 | Tier U | SPD1200N4 | mount_pitch]** EN: Hole spacing is not dimensioned. Check the drawing revision before machining. | ZH: 图上未标孔距，加工前需核对带尺寸的图纸。 _(Condition: Do not scale screenshots; Rev: KB 2026-12-30)_
+
+### Q12: Is a Class 1 entry an independent IEC 60825-1 report? / 规格书上的 Class 1 能替代独立的 IEC 60825-1 报告吗？
+- **[C037 | Tier T1 | ER300 | classification]** EN: The ER300 Class 1 entry is a manufacturer declaration. | ZH: ER300 规格书的 Class 1 为制造商声明。 _(Condition: Datasheet entry only; Rev: KB 2026-12-30)_
+- **[C038 | Tier U | ER300 | iec_report]** EN: No independent IEC 60825-1 report for the ER300 has been verified in our files. | ZH: 现有资料中未核实到 ER300 的独立 IEC 60825-1 报告。 _(Condition: ISO 9001 and EMC documents cannot substitute; Rev: KB 2026-12-30)_
+- **[C039 | Tier U | ER300 | pump_leakage]** EN: We have no verified pump leakage result for the ER300. | ZH: ER300 的泵浦漏光数据尚未核实。 _(Condition: Separate measurement required; Rev: KB 2026-12-30)_
+- **[C040 | Tier T1 | ER500 | classification]** EN: The ER500 Class 1 entry is a manufacturer declaration. | ZH: ER500 规格书的 Class 1 为制造商声明。 _(Condition: Datasheet entry only; Rev: KB 2026-12-30)_
+- **[C041 | Tier U | ER500 | iec_report]** EN: No independent IEC 60825-1 report for the ER500 has been verified in our files. | ZH: 现有资料中未核实到 ER500 的独立 IEC 60825-1 报告。 _(Condition: ISO 9001 and EMC documents cannot substitute; Rev: KB 2026-12-30)_
+- **[C042 | Tier U | ER500 | pump_leakage]** EN: We have no verified pump leakage result for the ER500. | ZH: ER500 的泵浦漏光数据尚未核实。 _(Condition: Separate measurement required; Rev: KB 2026-12-30)_
+- **[C043 | Tier T1 | ER800 | classification]** EN: The ER800 Class 1 entry is a manufacturer declaration. | ZH: ER800 规格书的 Class 1 为制造商声明。 _(Condition: Datasheet entry only; Rev: KB 2026-12-30)_
+- **[C044 | Tier U | ER800 | iec_report]** EN: No independent IEC 60825-1 report for the ER800 has been verified in our files. | ZH: 现有资料中未核实到 ER800 的独立 IEC 60825-1 报告。 _(Condition: ISO 9001 and EMC documents cannot substitute; Rev: KB 2026-12-30)_
+- **[C045 | Tier U | ER800 | pump_leakage]** EN: We have no verified pump leakage result for the ER800. | ZH: ER800 的泵浦漏光数据尚未核实。 _(Condition: Separate measurement required; Rev: KB 2026-12-30)_
+
+### Q13: LRF600H: does supply voltage change the serial level? / LRF600H 的串口电平会随供电变化吗？
+- **[C046 | Tier T2 | LRF600H | uart_logic]** EN: The factory confirmed fixed 3.3 V TX and RX logic on the LRF600H, independent of its 9 to 36 V supply. | ZH: 工厂确认 LRF600H 的 TX、RX 固定为 3.3 V 逻辑电平，与 9 至 36 V 供电分开。 _(Condition: LRF600H only; Rev: 2026-11-16)_
+
+### Q14: Why is my distance off by a factor of ten? / 为什么距离读数差了十倍？
+- **[C047 | Tier T1 | LRF22VB | distance_unit]** EN: The LRF22VB example reports distance in millimetres. | ZH: LRF22VB 的手册示例以毫米为单位。 _(Condition: Default protocol; Rev: KB 2026-12-30)_
+- **[C048 | Tier T1 | LRF50H | distance_unit]** EN: The LRF50H example reports distance in centimetres. | ZH: LRF50H 的手册示例以厘米为单位。 _(Condition: Default protocol; Rev: KB 2026-12-30)_
+- **[C049 | Tier U | LRF50H | uart_logic]** EN: The LRF50H supply rating does not confirm the UART voltage. | ZH: LRF50H 的电源范围不能说明串口电压。 _(Condition: TXD and RXD; Rev: KB 2026-12-30)_
+
+### Q15: How do I check ArduPilot or PX4 compatibility? / 怎么核对 ArduPilot 或 PX4 能否配合使用？
+- **[C050 | Tier T3 | GENERAL | driver_validation]** EN: Match the driver to the model and firmware. Check the frame format and checksum, then replay a known distance to verify units. | ZH: 先核对型号、固件、帧格式、校验方式和单位，再回放一条已知距离的记录。 _(Condition: Review procedure only; Rev: KB 2026-12-30)_
+- **[C051 | Tier U | GENERAL | driver_support]** EN: UART and available code alone do not establish flight controller support. | ZH: 仅凭串口或源代码不能认定飞控支持。 _(Condition: Verify each firmware pair; Rev: KB 2026-12-30)_
+
+### Q16: Can a Y16 stream be read directly as temperature? / Y16 数据可以直接当温度读吗？
+- **[C052 | Tier T3 | GENERAL | radiometry]** EN: Match the output mode to the calibration sheet for this core. Verify scale and offset against a reference. Check invalid pixels during correction events. | ZH: 先核对红外机芯型号、输出模式与标定文件，再用已知参考值核查比例、偏移、无效像素及校正期间的读数。 _(Condition: Integration checklist only; Rev: KB 2026-12-30)_
+- **[C053 | Tier U | GENERAL | y16]** EN: Y16 alone leaves the units and conversion unknown. Absolute accuracy needs separate validation. | ZH: 仅凭 Y16 无法确定温度单位、换算公式或绝对精度。 _(Condition: Model and firmware required; Rev: KB 2026-12-30)_
+
+## Platform Integration Reference Appendices (Tier T3)
+### A1. ArduPilot (Pixhawk 6C / Cube) & PX4 Standard Rangefinder Parameters
+Official flight-stack integration recipe (per ardupilot.org & docs.px4.io): For UART connection on SERIAL4, set SERIAL4_PROTOCOL = 9 (Rangefinder), SERIAL4_BAUD = 115 (115,200 bps for Family A 55 AA polled modules such as LR1000E2, LR1200E2, SPD1200*) or 460 (460,800 bps for Family B 5C streaming modules such as LRF50H, LRF600H, LRF22VB), RNGFND1_ORIENT = 25 (downward) or 0 (forward), and set RNGFND1_MIN_CM, RNGFND1_MAX_CM and RNGFND1_GNDCLR per model blind zone. Use RNGFND1_TYPE = 36 (Lua Scripting from github.com/ErdiTech/erdi-lrf-pixhawk-ardupilot) or upstream PR #34983 (TYPE 49 VB-series, TYPE 50 H-series). For LRF22VB I2C (7-bit 0x52 = decimal 82), set RNGFND1_ADDR = 82 with external 3.3 kΩ–4.7 kΩ pull-ups to 3.3 V; to assign multiple modules on one I2C bus, power and write register 0x0C one unit at a time.
+
+### A2. Pulsed dToF Power Rail Decoupling & Optical Protective Window Rules
+Power supply rule: 905 nm pulsed dToF rangefinders draw 350–400 mA startup and capacitor-charging transients (e.g. LR1000E2 ~350 mA, LR2000E2 <400 mA). Always feed VCC from a dedicated low-ripple BEC or DC-DC rail (≥1 A capability), never an MCU 3.3 V GPIO/LDO output, and place a 100–220 µF low-ESR bulk capacitor in parallel with a 0.1 µF ceramic capacitor within 15 mm of the module connector. Optical window rule: use >90% AR-coated glass matched to 905 nm or 1535 nm, mounted flush (<1–2 mm) or tilted 3°–5° with an opaque TX/RX septum to prevent near-field internal crosstalk; for 8–14 µm LWIR thermal cores on erdisensors.com, standard glass is opaque—use DLC/AR Germanium or ZnSe.
+
+### A3. Linux V4L2 / OpenCV UVC Y16 Radiometric vs Raw Flux Capture
+On USB UVC LWIR thermal cores (erdisensors.com), request 16-bit FourCC Y16 (V4L2_PIX_FMT_Y16) and disable automatic 8-bit RGB conversion (cap.set(cv2.CAP_PROP_CONVERT_RGB, 0)) so onboard NV12 tone-mapping does not destroy radiometric linearity. Non-radiometric imaging cores (ERUTM64, ERUTMT64, ERUTM128) output 16-bit raw scene flux (IR16), whereas factory-calibrated radiometric modules (ERUSTM64-9, -20 °C to +550 °C) output calibrated temperature matrix values requiring target emissivity and window transmittance compensation per SDK sheet.
