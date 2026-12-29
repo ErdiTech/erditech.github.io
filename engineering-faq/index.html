@@ -351,31 +351,34 @@ html[lang="zh-CN"] .d1{font-weight:600;line-height:1.2;letter-spacing:-.01em}
         </div>
         <div>
           <div style="display:flex;justify-content:space-between;align-items:center;font:600 11.5px/16px var(--mono);color:#E2E8F0;letter-spacing:.03em;margin-bottom:8px"><span>PULSED dToF UART & ≥1A BEC DECOUPLING WIRING</span><a href="#Q03" style="color:#FDE047;text-decoration:none">Inrush specs ↓</a></div>
-          <svg viewBox="0 0 460 156" width="100%" role="img" aria-label="UART and BEC capacitor decoupling schematic">
-            <rect x="4" y="8" width="144" height="140" rx="6" fill="#131E36" stroke="#60A5FA" stroke-width="1.4"/>
-            <text x="14" y="30" fill="#FDE047" font-family="monospace" font-size="12" font-weight="700">HOST / PIXHAWK</text>
-            <text x="14" y="56" fill="#FFFFFF" font-family="monospace" font-size="11.5" font-weight="600">BEC ≥1A Rail</text>
-            <text x="14" y="82" fill="#BAE6FD" font-family="monospace" font-size="11.5">UART TX (3.3V)</text>
-            <text x="14" y="108" fill="#A7F3D0" font-family="monospace" font-size="11.5">UART RX (3.3V)</text>
-            <text x="14" y="134" fill="#E2E8F0" font-family="monospace" font-size="11.5">GND (Common)</text>
+          <svg viewBox="0 0 460 168" width="100%" role="img" aria-label="UART and BEC capacitor decoupling schematic">
+            <rect x="4" y="8" width="144" height="152" rx="6" fill="#131E36" stroke="#60A5FA" stroke-width="1.4"/>
+            <text x="14" y="28" fill="#FDE047" font-family="monospace" font-size="11.5" font-weight="700">HOST / PIXHAWK</text>
+            <text x="14" y="52" fill="#FFFFFF" font-family="monospace" font-size="11" font-weight="600">BEC ≥1A Rail</text>
+            <text x="14" y="76" fill="#BAE6FD" font-family="monospace" font-size="11">UART TX (3.3V)</text>
+            <text x="14" y="100" fill="#A7F3D0" font-family="monospace" font-size="11">UART RX (3.3V)</text>
+            <text x="14" y="124" fill="#E2E8F0" font-family="monospace" font-size="11">GND (Common)</text>
+            <text x="14" y="148" fill="#FED7AA" font-family="monospace" font-size="10.5">GPIO / Tie-High</text>
 
-            <rect x="294" y="8" width="162" height="140" rx="6" fill="#131E36" stroke="#FDE047" stroke-width="1.4"/>
-            <text x="304" y="30" fill="#FDE047" font-family="monospace" font-size="12" font-weight="700">ERDI 6P MODULE</text>
-            <text x="304" y="56" fill="#FFFFFF" font-family="monospace" font-size="11.5" font-weight="600">VCC (350mA pk)</text>
-            <text x="304" y="82" fill="#BAE6FD" font-family="monospace" font-size="11.5">RX (Check T1/T2)</text>
-            <text x="304" y="108" fill="#A7F3D0" font-family="monospace" font-size="11.5">TX (3.3V TTL)</text>
-            <text x="304" y="134" fill="#FED7AA" font-family="monospace" font-size="11">Pin6 EN: by SKU</text>
+            <rect x="294" y="8" width="162" height="152" rx="6" fill="#131E36" stroke="#FDE047" stroke-width="1.4"/>
+            <text x="304" y="28" fill="#FDE047" font-family="monospace" font-size="11.5" font-weight="700">ERDI 6P MODULE</text>
+            <text x="304" y="52" fill="#FFFFFF" font-family="monospace" font-size="11" font-weight="600">Pin1/2 VCC (350mA)</text>
+            <text x="304" y="76" fill="#BAE6FD" font-family="monospace" font-size="11">UART RX (Check T2)</text>
+            <text x="304" y="100" fill="#A7F3D0" font-family="monospace" font-size="11">UART TX (3.3V TTL)</text>
+            <text x="304" y="124" fill="#E2E8F0" font-family="monospace" font-size="11">GND (Common)</text>
+            <text x="304" y="148" fill="#FED7AA" font-family="monospace" font-size="10.5">Pin6 EN (SKU-spec)</text>
 
-            <line x1="148" y1="52" x2="294" y2="52" stroke="#F87171" stroke-width="2"/>
-            <line x1="148" y1="78" x2="294" y2="78" stroke="#38BDF8" stroke-width="1.8"/>
-            <line x1="148" y1="104" x2="294" y2="104" stroke="#34D399" stroke-width="1.8"/>
-            <line x1="148" y1="130" x2="294" y2="130" stroke="#CBD5E1" stroke-width="1.8"/>
+            <line x1="148" y1="48" x2="294" y2="48" stroke="#F87171" stroke-width="2"/>
+            <line x1="148" y1="72" x2="294" y2="72" stroke="#38BDF8" stroke-width="1.8"/>
+            <line x1="148" y1="96" x2="294" y2="96" stroke="#34D399" stroke-width="1.8"/>
+            <line x1="148" y1="120" x2="294" y2="120" stroke="#CBD5E1" stroke-width="1.8"/>
+            <line x1="148" y1="144" x2="294" y2="144" stroke="#FDBA74" stroke-width="1.5" stroke-dasharray="4 3"/>
 
-            <line x1="252" y1="52" x2="252" y2="86" stroke="#FDE047" stroke-width="1.8"/>
-            <line x1="242" y1="86" x2="262" y2="86" stroke="#FDE047" stroke-width="2.4"/>
-            <line x1="242" y1="93" x2="262" y2="93" stroke="#FDE047" stroke-width="2.4"/>
-            <line x1="252" y1="93" x2="252" y2="130" stroke="#FDE047" stroke-width="1.8"/>
-            <text x="162" y="42" fill="#FDE047" font-family="monospace" font-size="11" font-weight="700">220µF + 0.1µF ≤15mm</text>
+            <line x1="252" y1="48" x2="252" y2="80" stroke="#FDE047" stroke-width="1.8"/>
+            <line x1="242" y1="80" x2="262" y2="80" stroke="#FDE047" stroke-width="2.4"/>
+            <line x1="242" y1="87" x2="262" y2="87" stroke="#FDE047" stroke-width="2.4"/>
+            <line x1="252" y1="87" x2="252" y2="120" stroke="#FDE047" stroke-width="1.8"/>
+            <text x="162" y="39" fill="#FDE047" font-family="monospace" font-size="10.5" font-weight="700">220µF + 0.1µF ≤15mm</text>
           </svg>
         </div>
       </div>
