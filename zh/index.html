@@ -172,7 +172,7 @@
           "name": "铒迪测距模块如何接入 ArduPilot（Pixhawk 6C）、PX4 或 ROS 2？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "ArduPilot 飞控分两条路径：若加载开源 Lua 脚本（SCR_ENABLE=1，RNGFND1_TYPE=36），飞控串口须设 SERIALx_PROTOCOL=28（Scripting）；若使用上游原生驱动 PR #34983（VB 系列 TYPE 49、H 系列 TYPE 50），飞控串口设 SERIALx_PROTOCOL=9（Rangefinder），量程边界按飞控固件参数表设置（Copter 4.5.x 稳定版以厘米设 RNGFND1_MIN_CM、RNGFND1_MAX_CM、RNGFND1_GNDCLR_CM；ArduPilot 4.6+ 以米设 RNGFND1_MIN、RNGFND1_MAX、RNGFND1_GNDCLR）。ROS 2 Humble/Jazzy、Python（pip install erdi-lrf）、STM32 HAL DMA 与 Arduino 源码均以 MIT 协议公开在 github.com/ErdiTech。"
+            "text": "ArduPilot 飞控分两条路径：若加载开源 Lua 脚本（SCR_ENABLE=1，RNGFND1_TYPE=36），飞控串口须设 SERIALx_PROTOCOL=28（Scripting）；若使用上游原生驱动 PR #34983（VB 系列 TYPE 49、H 系列 TYPE 50），飞控串口设 SERIALx_PROTOCOL=9（Rangefinder）。在 Copter 4.5.7 / 4.6.2 稳定版中以厘米（cm）为单位设置 RNGFND1_MIN_CM、RNGFND1_MAX_CM 与 RNGFND1_GNDCLEAR（其他分支或开发版按当前所刷固件的参数定义填写）。ROS 2 Humble/Jazzy、Python（pip install erdi-lrf）、STM32 HAL DMA 与 Arduino 源码均以 MIT 协议公开在 github.com/ErdiTech。"
           }
         }
       ]
@@ -444,7 +444,7 @@ html[lang="zh-CN"] .d1{font-weight:600;line-height:1.2;letter-spacing:-.01em}
       <li><a href="/zh/engineering-faq/#Q02"><b>LR1000E2 / LR1200E2 串口电平与 6 芯线束</b><span>LR1000E2 固定 3.3V UART（C004）；LR1200E2 兼容 3.3V/5V 且纯串口控制使能接高电平（C008/C009），启动冲击约 350mA（C010）。</span></a></li>
       <li><a href="/zh/engineering-faq/#Q13"><b>LRF600H 工业宽压与 Q14 厘米/毫米 10 倍单位差</b><span>LRF600H 供电 9–36V 但串口固定 3.3V 逻辑（C046）；LRF50H 示例回传厘米（cm, C048），LRF22VB 示例回传毫米（mm, C047）。</span></a></li>
       <li><a href="/zh/engineering-faq/#Q09"><b>LRF22VB 停测边界（Q08）与 I²C 掉电保存（Q09）</b><span>默认 7 位地址 0x52（寄存器 0x0C 改址掉电保留，C029/C030）；UART 停测指令未说明进入休眠（C024），多板同址首配仍待核实（C031）。</span></a></li>
-      <li><a href="/zh/engineering-faq/#Q15"><b>ArduPilot (Pixhawk 6C) / PX4 / ROS 2 对接</b><span>Lua 脚本用 SERIALx_PROTOCOL=28 + TYPE 36，原生 PR #34983 用 SERIALx_PROTOCOL=9 + TYPE 49/50，量程边界按固件设 MIN_CM/MAX_CM（Copter 4.5.x）或 MIN/MAX（4.6+）。</span></a></li>
+      <li><a href="/zh/engineering-faq/#Q15"><b>ArduPilot (Pixhawk 6C) / PX4 / ROS 2 对接</b><span>Lua 脚本用 SERIALx_PROTOCOL=28 + TYPE 36，原生 PR #34983 用 SERIALx_PROTOCOL=9 + TYPE 49/50，Copter 4.5.7/4.6.2 以厘米设 RNGFND1_MIN_CM / MAX_CM / GNDCLEAR。</span></a></li>
       <li><a href="/zh/engineering-faq/#Q16"><b>红外机芯 UVC Y16 原始流与 T-Linear 测温</b><span>区分非测温机芯 IR16 辐射通量与 ERUSTM64-9 出厂标定温度矩阵，附 OpenCV V4L2 禁用 8 位转换代码。</span></a></li>
       <li><a href="/lrf-uart-protocol-decoder/"><b>在线 UART 十六进制帧解码器（MIT 开源）</b><span>粘贴串口抓包或通过浏览器 WebSerial 直连模块，自动识别 55 AA / 5C 等主流测距帧并验算校验和。</span></a></li>
       <li><a href="https://erdisensors.com/zh/"><b>16 款非制冷氧化钒红外机芯与 DRI 计算器</b><span>8 µm 9g 无挡片机芯、12 µm 640/1280 模组、双光同轴视场匹配指南与锗/硒化锌红外窗口选型。</span></a></li>
@@ -459,7 +459,7 @@ html[lang="zh-CN"] .d1{font-weight:600;line-height:1.2;letter-spacing:-.01em}
 <details name="zhfaq" open><summary>铒迪科技旗下四个官方技术站点（erdilrf.com、specs.erdilrf.com、erdisensors.com、erditech.com）如何分工？</summary><p>erdilrf.com 是激光测距官方在线商城，收录 59 款带公开美元单价、支持 1 台起在线下单的型号（47 款激光测距模块 + 12 款铒玻璃激光源，全球 DHL 包邮）。specs.erdilrf.com 是激光规格数据库，完整收录 62 款型号的厂商原始测程条件与 JSON/CSV 开放数据。erdisensors.com 是红外热成像独立目录，另列 16 款非制冷 8µm/12µm 氧化钒长波红外机芯、全幅测温模组与民用无人机双光吊舱。erditech.com（及 community.erditech.com）是品牌与开源工程中心，托管在线串口解码器、190 款跨品牌对比库、7 套开源驱动与硬件集成溯源问答。</p></details>
 <details name="zhfaq" open><summary>LR1000E2、LR1200E2、LRF600H、SPD1200N2 等成熟产品的串口电平和线束怎么核对？</summary><p>各型号硬件接口严格按实测与手册分列：LR1000E2 与 LRF600H 经工厂确认均为固定 3.3 V UART 逻辑电平（LRF600H 独立于 9–36 V 外部供电）；LR1200E2 经工厂确认兼容 3.3 V 与 5 V 串口逻辑，仅用串口控制时第 6 脚使能接高电平，随货配 6 芯 0.8 mm 间距线束；SPD1200N2 确认采用不随供电变化的 TTL 接口，具体收发电压阈值与使能脚批次极性须按当批手册核对。全部 16 类高频工程细节见 erditech.com/zh/engineering-faq/。</p></details>
 <details name="zhfaq" open><summary>国内企业采购支持 13% 增值税专用发票和人民币对公结算吗？</summary><p>支持。海外客户可通过 erdilrf.com 直接按公开美元价刷卡、PayPal、银行电汇（T/T）或 USDT-TRC20 结算（1 台起订，DHL 直发）；国内企业与科研院所支持对公人民币转账并开具 13% 增值税专用发票，发邮件至 tommy@erdimail.com 或联系 +86 133 0819 5790 即可当班获取形式发票或含税合同。</p></details>
-<details name="zhfaq" open><summary>铒迪测距模块如何接入 ArduPilot（Pixhawk 6C）、PX4 或 ROS 2？</summary><p>ArduPilot 飞控分两条路径：若加载开源 Lua 脚本（SCR_ENABLE=1，RNGFND1_TYPE=36），飞控串口须设 SERIALx_PROTOCOL=28（Scripting）；若使用上游原生驱动 PR #34983（VB 系列 TYPE 49、H 系列 TYPE 50），飞控串口设 SERIALx_PROTOCOL=9（Rangefinder），量程边界按飞控固件参数表设置（Copter 4.5.x 稳定版以厘米设 RNGFND1_MIN_CM、RNGFND1_MAX_CM、RNGFND1_GNDCLR_CM；ArduPilot 4.6+ 以米设 RNGFND1_MIN、RNGFND1_MAX、RNGFND1_GNDCLR）。ROS 2 Humble/Jazzy、Python（pip install erdi-lrf）、STM32 HAL DMA 与 Arduino 源码均以 MIT 协议公开在 github.com/ErdiTech。</p></details>
+<details name="zhfaq" open><summary>铒迪测距模块如何接入 ArduPilot（Pixhawk 6C）、PX4 或 ROS 2？</summary><p>ArduPilot 飞控分两条路径：若加载开源 Lua 脚本（SCR_ENABLE=1，RNGFND1_TYPE=36），飞控串口须设 SERIALx_PROTOCOL=28（Scripting）；若使用上游原生驱动 PR #34983（VB 系列 TYPE 49、H 系列 TYPE 50），飞控串口设 SERIALx_PROTOCOL=9（Rangefinder）。在 Copter 4.5.7 / 4.6.2 稳定版中以厘米（cm）为单位设置 RNGFND1_MIN_CM、RNGFND1_MAX_CM 与 RNGFND1_GNDCLEAR（其他分支或开发版按当前所刷固件的参数定义填写）。ROS 2 Humble/Jazzy、Python（pip install erdi-lrf）、STM32 HAL DMA 与 Arduino 源码均以 MIT 协议公开在 github.com/ErdiTech。</p></details>
 </div>
 </section>
 

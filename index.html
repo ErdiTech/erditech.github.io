@@ -201,7 +201,7 @@
           "name": "Can I use an ERDI module with ArduPilot, PX4 or ROS 2?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. In ArduPilot, use our Lua script (SCR_ENABLE=1, SERIALx_PROTOCOL=28 Scripting, RNGFND1_TYPE=36) or upstream native driver pull request #34983 (SERIALx_PROTOCOL=9 Rangefinder, TYPE 49 for VB series, TYPE 50 for H series), setting range bounds per your firmware's parameter table (RNGFND1_MIN_CM / RNGFND1_MAX_CM / RNGFND1_GNDCLR_CM in cm on Copter 4.5.x, or RNGFND1_MIN / RNGFND1_MAX / RNGFND1_GNDCLR in metres on ArduPilot 4.6+). MIT-licensed ROS 2, Python (pip install erdi-lrf), Arduino, STM32 HAL and ESP32 drivers are on github.com/ErdiTech."
+            "text": "Yes. In ArduPilot, use our Lua script (SCR_ENABLE=1, SERIALx_PROTOCOL=28 Scripting, RNGFND1_TYPE=36) or upstream native driver pull request #34983 (SERIALx_PROTOCOL=9 Rangefinder, TYPE 49 for VB series, TYPE 50 for H series); on stable Copter 4.5.7 / 4.6.2 set RNGFND1_MIN_CM, RNGFND1_MAX_CM and RNGFND1_GNDCLEAR in cm (for other builds, follow the installed firmware's parameter definitions). MIT-licensed ROS 2, Python (pip install erdi-lrf), Arduino, STM32 HAL and ESP32 drivers are on github.com/ErdiTech."
           }
         },
         {
