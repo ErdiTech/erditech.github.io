@@ -198,8 +198,9 @@
 .toc-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px}
 .toc-chips a{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border:1px solid var(--rule);border-radius:4px;font:500 12.5px/1 var(--mono);text-decoration:none;color:var(--ink);background:var(--stripe)}
 .toc-chips a:hover{border-color:var(--cobalt);color:var(--cobalt);background:#EDF2FF}
+.cat-wrap{width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
 .cat-matrix{width:100%;border-collapse:collapse;margin:16px 0 8px;font-size:14.5px;background:#fff}
-.cat-matrix th,.cat-matrix td{padding:12px 14px;border:1px solid var(--rule);text-align:left;vertical-align:top}
+.cat-matrix th,.cat-matrix td{padding:11px 12px;border:1px solid var(--rule);text-align:left;vertical-align:top;overflow-wrap:anywhere}
 .cat-matrix th{background:var(--table-head);font-weight:600}
 .hw-hero-bench{background:#F6F8FC;border-left:1px solid var(--rule);padding:24px 28px;display:flex;flex-direction:column;justify-content:space-between;gap:16px;height:100%}
 .hw-legend{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding-bottom:12px;border-bottom:1px solid var(--rule)}
@@ -417,7 +418,7 @@
 <section class="blk intro" id="catalogs" aria-labelledby="cat-title">
   <div class="blk-l"><p class="kick">OFFICIAL ARCHITECTURE · 四大官方技术站点</p><h2 id="cat-title">商城、条件规格库、红外机芯与开源工具分站托管</h2><p class="muted">统计口径经 2026-12-30 全站统一核定，消除跨站数量歧义。</p></div>
   <div class="blk-r">
-    <table class="cat-matrix">
+    <div class="cat-wrap"><table class="cat-matrix">
       <thead><tr><th>官方站点</th><th>收录规模与统计边界</th><th>核心工程用途</th></tr></thead>
       <tbody>
         <tr class="erdi"><td><a href="https://erdilrf.com/zh/"><strong>erdilrf.com (/zh/)</strong></a></td><td><strong>59 款在售激光产品</strong>（47 款测距模块 + 12 款铒玻璃光源）</td><td>公开美元阶梯单价、1 台起在线下单（含全球 DHL）、180+ 同行平替表与 ROS 2/KiCad 数字孪生工作台</td></tr>
@@ -425,7 +426,7 @@
         <tr><td><a href="https://erdisensors.com/zh/"><strong>erdisensors.com (/zh/)</strong></a></td><td><strong>16 款非制冷红外产品</strong>（8µm 9g 无挡片 + 12µm 640/1280 + 测温 + 民用吊舱）</td><td>非 ITAR 商业直发氧化钒热像机芯、-20°C 至 +550°C 标定温度矩阵、Johnson DRI 仿真器与 FLIR Boson 平替表</td></tr>
         <tr><td><a href="https://erditech.com/zh/"><strong>erditech.com (/zh/)</strong></a><br><a href="https://community.erditech.com/tags/chinese">community.erditech.com</a></td><td><strong>7 套开源驱动 + 190 款跨厂库 + 16 专题硬件手册</strong></td><td>WebSerial 浏览器串口解码器、Python/ROS 2/STM32/ArduPilot 驱动源码及 T1/T2/T3/U 四级证据技术问答</td></tr>
       </tbody>
-    </table>
+    </table></div>
   </div>
 </section>
 
