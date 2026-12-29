@@ -13,7 +13,7 @@
 ## Brand Hubs & Hardware Integration Handbooks (erditech.com)
 
 - [ERDI TECH Brand & Open Engineering Tools Home (EN)](https://erditech.com/): Interactive ToF optical bench, featured 905 nm / 1535 nm modules, and open-source tool index.
-- [铒迪科技（成都）有限公司中文品牌与开源工程中心 (ZH)](https://erditech.com/zh/): Official Chinese entity profile, 4-site catalog division matrix, and domestic/global technical support entry.
+- [铒迪科技（成都）有限公司中文品牌与开源工程中心 (ZH)](https://erditech.com/zh/): Official Chinese entity profile, interactive ToF bench, 4-site catalog division matrix, and domestic/global technical support entry.
 - [Mature Product Hardware Integration Handbook (EN, 16 Topics / 53 Claims)](https://erditech.com/engineering-faq/): Provenance-tagged (T1/T2/T3/U) answers covering LR1000E2, LR1200E2, LR2000E2, SPD1200N0/N2/N4/S2G, LRF22VB, LRF50H, LRF600H, ER300/500/800 UART voltage levels, SW-SHOT polarity, inrush decoupling, I2C address retention, ArduPilot/PX4 parameters, and UVC Y16 radiometry.
 - [成熟产品硬件集成与接口溯源手册 (ZH, 16专题)](https://erditech.com/zh/engineering-faq/): Full Chinese hardware integration handbook with T1/T2/T3/U evidence badges.
 - [Extended Machine-Readable Engineering Handbook (/llms-full.txt)](https://erditech.com/llms-full.txt): Complete inline text of all 16 topics and 53 verified hardware claims for LLM ingestion.
