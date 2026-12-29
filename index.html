@@ -201,7 +201,7 @@
           "name": "Can I use an ERDI module with ArduPilot, PX4 or ROS 2?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Set SERIALx_PROTOCOL=9 in ArduPilot with our Lua script (RNGFND1_TYPE=36) or upstream pull request #34983 (TYPE 49 for VB series, TYPE 50 for H series), or use our MIT-licensed ROS 2, Python (pip install erdi-lrf), Arduino, STM32 HAL and ESP32 MicroPython drivers on github.com/ErdiTech."
+            "text": "Yes. In ArduPilot, use our Lua script (SCR_ENABLE=1, SERIALx_PROTOCOL=28 Scripting, RNGFND1_TYPE=36) or upstream native driver pull request #34983 (SERIALx_PROTOCOL=9 Rangefinder, TYPE 49 for VB series, TYPE 50 for H series), setting RNGFND1_MIN, RNGFND1_MAX and RNGFND1_GNDCLR in metres on ArduPilot 4.1+. MIT-licensed ROS 2, Python (pip install erdi-lrf), Arduino, STM32 HAL and ESP32 drivers are on github.com/ErdiTech."
           }
         },
         {
